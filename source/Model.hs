@@ -22,3 +22,12 @@ data Playlist = Playlist{
         nomePlaylist :: String,
         listaDeMusicas :: Biblioteca
 }deriving (Show, Eq)
+
+data ErroMusica
+    = DuracaoInvalida
+    | AnoInvalido
+    | AvaliacaoInvalida
+    | ReproducoesInvalidas
+    | IdRepetido Int
+    | MusicaNaoEncontrada Int
+    deriving (Show, Eq)
