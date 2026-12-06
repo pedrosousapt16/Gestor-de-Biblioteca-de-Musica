@@ -1,8 +1,6 @@
 module Dados where
 
 import Model
-import Funcoes
-
 
 m1, m2, m3, m4, m5, m6, m7 :: Musica
 m1 = Musica 1 "Fantastic Life" "Cult Member" "Stockholm" Eletronica 291 2018 (Just 5) 908
@@ -16,9 +14,11 @@ m7 = Musica 7 "Midnight Loop" "Nova Aurora" "Loops" (Outro "Ambiente") 200 2019 
 bibliotecaGeral :: Biblioteca
 bibliotecaGeral = [m1, m2, m3, m4, m5, m6, m7]
 
+bibliotecaVazia :: Biblioteca
+bibliotecaVazia = []
+
 favoritas :: Playlist
 favoritas = Playlist "Favoritas" [m1, m4]
 
 vazia :: Playlist
 vazia = Playlist "Vazia" []
-
